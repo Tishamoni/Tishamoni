@@ -52,7 +52,7 @@ impacts people's lives.
 I am open to learning opportunities, collaborations,
 and professional networking.
 
----
+---www.linkedin.com/in/nazmoon-nahar-tisha-bb7170364
 
 ⭐ Thank you for visiting my GitHub profile!
 
