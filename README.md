@@ -9,7 +9,7 @@ I have an academic background in Computer Science and Engineering
 from North South University, Bangladesh.
 
 I am currently pursuing AI Engineering at 4Geeks Academy,
-where I am developing my skills in web technology,git,http.
+where I am developing my skills in web technology,error handling,Json, Rest API.
 
 I am passionate about solving real-world problems through
 technology, continuous learning, and innovation.
@@ -17,7 +17,6 @@ technology, continuous learning, and innovation.
 ## 🌱 Currently Learning
 
 - Artificial Intelligence
-- Machine Learning
 - Full-Stack Web Development
 - REST APIs and JSON
 - Git and GitHub
