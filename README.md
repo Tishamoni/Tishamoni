@@ -39,7 +39,7 @@ technology, continuous learning, and innovation.
 - Brain Tumor Segmentation using Deep Learning and U-Net
 - Diabetes Prediction using Machine Learning
 - Halal Food Ingredient Classification
-- Customer Churn Analysis and Prediction
+
 
 ## 🎯 Career Goals
 
