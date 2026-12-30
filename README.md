@@ -37,7 +37,7 @@ technology, continuous learning, and innovation.
 ## 🚀 My Projects
 
 - Brain Tumor Segmentation using Deep Learning and U-Net
-- Diabetes Prediction using Machine Learning
+- Project collaboration platform for my own university
 - Halal Food Ingredient Classification
 
 
